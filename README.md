@@ -27,3 +27,11 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+
+I use a notebook when I’m exploring data interactively and want to see results inline while I iterate quickly.
+
+I use a script when I need a reproducible program that runs top-to-bottom (for example in automation or CI) and is easier to test and review in Git.
+
+A good workflow is to prototype in a notebook, then move stable logic into a .py file and keep the notebook as a thin report.
