@@ -27,3 +27,13 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## How to run
+
+1) Activate the virtual environment:
+- Windows (PowerShell): `.venv\Scripts\Activate.ps1`
+- Windows (Git Bash): `source .venv/Scripts/activate`
+
+2) Install dependencies:
+```bash
+pip install -r requirements-prework.txt
